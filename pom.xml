@@ -4,13 +4,13 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>de.extio</groupId>
     <artifactId>game-engine</artifactId>
-    <version>1.0.43</version>
+    <version>1.0.44</version>
 
     <properties>
         <java.version>25</java.version>
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
-        <spring-boot.version>4.1.3</spring-boot.version>
+        <spring-boot.version>4.1.4</spring-boot.version>
         <zstd-jni.version>1.5.7-28</zstd-jni.version>
         <jorbis.version>0.0.17.4</jorbis.version>
         <vorbisspi.version>1.0.3.3</vorbisspi.version>
